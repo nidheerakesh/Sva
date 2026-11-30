@@ -160,7 +160,7 @@ def entry(item, dest, pcm, prov, transcript):
         "expected": item["expected"],
         "tags": item["tags"],
         "limitations": item["limitations"],
-        "review": {"fluentReview": "pending", "reviewer": None, "reviewedAt": None},
+        "review": item.get("review", {"fluentReview": "pending", "reviewer": None, "reviewedAt": None, "scope": None}),
     }
 
 

@@ -92,7 +92,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -139,7 +140,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -191,7 +193,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -251,7 +254,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -305,7 +309,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -356,7 +361,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -428,9 +434,10 @@
         "eSpeak Malayalam is low quality; real recordings are needed for T04."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -498,9 +505,10 @@
         "eSpeak Malayalam is low quality; real recordings are needed for T04."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -547,9 +555,10 @@
         "Sentence taken from DESIGN.md §8.2; still needs fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -592,9 +601,10 @@
         "Sentence taken from DESIGN.md §8.2; still needs fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -645,9 +655,10 @@
         "Translation authored without fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -694,9 +705,10 @@
         "Translation authored without fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -749,9 +761,10 @@
         "Latin-script Manglish rendered with an English voice; pronunciation of 'kazhichu' is approximate."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -801,9 +814,10 @@
         "Sentence taken from DESIGN.md §8.2; still needs fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -849,9 +863,10 @@
         "Sentence taken from DESIGN.md §8.2; still needs fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -904,9 +919,10 @@
         "Transcript may render the number as digits or words; both are acceptable."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -955,9 +971,10 @@
         "Transcript may render the number as digits or words; both are acceptable."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -1027,9 +1044,10 @@
         "Translation authored without fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -1095,9 +1113,10 @@
         "Translation authored without fluent review."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -1164,9 +1183,10 @@
         "Latin-script Hinglish rendered with an English voice."
       ],
       "review": {
-        "fluentReview": "pending",
-        "reviewer": null,
-        "reviewedAt": null
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -1208,9 +1228,10 @@
       ],
       "limitations": [],
       "review": {
-        "fluentReview": "pending",
+        "fluentReview": "not_applicable",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": "no speech"
       }
     },
     {
@@ -1256,7 +1277,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     },
     {
@@ -1313,7 +1335,8 @@
       "review": {
         "fluentReview": "pending",
         "reviewer": null,
-        "reviewedAt": null
+        "reviewedAt": null,
+        "scope": null
       }
     }
   ]

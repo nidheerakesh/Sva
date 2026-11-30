@@ -238,6 +238,12 @@
       "mms": {
         "model": "facebook/mms-tts-mal",
         "spokenText": "മെറ്റ്ഫോർമിൻ അഞ്ഞൂറ് മില്ലിഗ്രാം ഗുളിക ദിവസവും രാവിലെ ഭക്ഷണത്തിനു ശേഷം ഒന്ന് കഴിക്കണം രണ്ടാഴ്ച കഴിഞ്ഞ് വീണ്ടും വരണം"
+      },
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -263,6 +269,12 @@
       "mms": {
         "model": "facebook/mms-tts-mal",
         "spokenText": null
+      },
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -292,6 +304,12 @@
       "mms": {
         "model": "facebook/mms-tts-mal",
         "spokenText": null
+      },
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -319,7 +337,13 @@
       ],
       "limitations": [
         "Latin-script Manglish rendered with an English voice; pronunciation of 'kazhichu' is approximate."
-      ]
+      ],
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
+      }
     },
     {
       "id": "hi-intent-dose",
@@ -347,6 +371,12 @@
       "mms": {
         "model": "facebook/mms-tts-hin",
         "spokenText": null
+      },
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -378,6 +408,12 @@
       "mms": {
         "model": "facebook/mms-tts-hin",
         "spokenText": "मेरी फास्टिंग शुगर आज एक सौ तीस थी"
+      },
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -426,6 +462,12 @@
       "mms": {
         "model": "facebook/mms-tts-hin",
         "spokenText": "मेटफॉर्मिन पाँच सौ मिलीग्राम की एक गोली रोज़ नाश्ते के बाद लेनी है दो हफ़्ते बाद फिर से दिखाइए"
+      },
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
       }
     },
     {
@@ -467,7 +509,13 @@
       ],
       "limitations": [
         "Latin-script Hinglish rendered with an English voice."
-      ]
+      ],
+      "review": {
+        "fluentReview": "approved",
+        "reviewer": "@nidheerakesh",
+        "reviewedAt": "2026-11-30",
+        "scope": "script wording (natural for a fluent speaker); expected fields not separately reviewed"
+      }
     },
     {
       "id": "edge-silence",
@@ -489,7 +537,13 @@
       "tags": [
         "silence"
       ],
-      "limitations": []
+      "limitations": [],
+      "review": {
+        "fluentReview": "not_applicable",
+        "reviewer": null,
+        "reviewedAt": null,
+        "scope": "no speech"
+      }
     },
     {
       "id": "edge-noise-today",

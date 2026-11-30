@@ -67,9 +67,17 @@ class ManifestTest(unittest.TestCase):
         for i in self.items:
             self.assertIs(i["synthetic"], True, i["id"])
             self.assertIs(i["provenance"]["humanVoice"], False, i["id"])
-            self.assertIn(i["review"]["fluentReview"], {"pending", "approved", "changes_requested"})
-            if i["review"]["fluentReview"] == "approved":
-                self.assertTrue(i["review"]["reviewer"], i["id"])
+            r = i["review"]
+            self.assertIn(r["fluentReview"], {"pending", "approved", "changes_requested", "not_applicable"})
+            if r["fluentReview"] == "approved":
+                self.assertTrue(r["reviewer"] and r["reviewedAt"] and r["scope"], i["id"])
+            if r["fluentReview"] == "not_applicable":
+                self.assertEqual(i["script"], [], i["id"])
+
+    def test_indic_scripts_reviewed(self):
+        for i in self.items:
+            if i["group"] in ("ml", "hi"):
+                self.assertEqual(i["review"]["fluentReview"], "approved", i["id"])
 
     def test_limits_and_locales(self):
         for i in self.items:
